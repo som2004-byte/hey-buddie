@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hey Bestie! - Funny Message</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Hearts Background -->
+        <div class="hearts-container">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <div class="emoji">🤪</div>
+                <h1 class="title">Hey Bestie! You're Awesome! 🎉</h1>
+                <div class="subtitle">Just wanted to remind you how amazing you are!</div>
+            </div>
+
+            <!-- Fun Card -->
+            <div class="apology-card">
+                <div class="card-content">
+                    <div class="sorry-text">
+                        <p class="main-message">You're not just my best friend, you're basically my partner in crime! 🕵️‍♀️ Here's why you're absolutely legendary:</p>
+                        
+                        <div class="apology-points">
+                            <div class="point">
+                                <i class="fas fa-laugh-beam"></i>
+                                <span>You make me laugh until my stomach hurts</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-pizza-slice"></i>
+                                <span>You're always down for pizza at 2 AM</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-magic"></i>
+                                <span>You turn boring days into adventures</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-rocket"></i>
+                                <span>You're basically a human meme generator</span>
+                            </div>
+                        </div>
+
+                        <div class="forgiveness-request">
+                            <p>So... are you ready to be reminded how awesome you are?</p>
+                            <div class="forgive-buttons">
+                                <button class="forgive-btn yes-btn" onclick="showForgiveness()">
+                                    <i class="fas fa-fire"></i>
+                                    Heck yeah! I'm awesome!
+                                </button>
+                                <button class="forgive-btn no-btn" onclick="showMoreApology()">
+                                    <i class="fas fa-meh"></i>
+                                    I'm having a humble day
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Elements -->
+            <div class="interactive-section">
+                <div class="hug-button" onclick="sendHug()">
+                    <i class="fas fa-hands"></i>
+                    <span>Send Virtual High-Five! 🖐️</span>
+                </div>
+                
+                <div class="love-meter">
+                    <div class="meter-label">Bestie Awesomeness Level</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill" id="loveMeter"></div>
+                    </div>
+                    <div class="meter-text">Calculating your epicness...</div>
+                </div>
+
+                <!-- NEW EPIC FEATURES -->
+                <div class="epic-features">
+                    <div class="feature-grid">
+                        <div class="feature-card" onclick="startVoiceGame()">
+                            <i class="fas fa-microphone"></i>
+                            <span>Voice Challenge! 🎤</span>
+                            <small>Say something funny!</small>
+                        </div>
+                        
+                        <div class="feature-card" onclick="startDrawingGame()">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>Draw Together! 🎨</span>
+                            <small>Create art together!</small>
+                        </div>
+                        
+                        <div class="feature-card" onclick="startMemeGenerator()">
+                            <i class="fas fa-laugh-beam"></i>
+                            <span>Meme Generator! 😂</span>
+                            <small>Create epic memes!</small>
+                        </div>
+                        
+                        <div class="feature-card" onclick="startDanceParty()">
+                            <i class="fas fa-music"></i>
+                            <span>Dance Party! 💃</span>
+                            <small>Let's dance!</small>
+                        </div>
+                        
+                        <div class="feature-card" onclick="startSecretEasterEgg()">
+                            <i class="fas fa-key"></i>
+                            <span>Secret Code! 🔐</span>
+                            <small>Find the hidden message!</small>
+                        </div>
+                        
+                        <div class="feature-card" onclick="startWebcamFun()">
+                            <i class="fas fa-camera"></i>
+                            <span>Webcam Fun! 📸</span>
+                            <small>Funny filters!</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Message (Hidden initially) -->
+        <div class="success-message" id="successMessage">
+            <div class="success-content">
+                <div class="success-emoji">🎉</div>
+                <h2>You're Absolutely Right!</h2>
+                <p>You ARE awesome! Thanks for being the best bestie ever! Let's go cause some chaos! 🚀</p>
+                <div class="celebration-hearts">
+                    <div class="celeb-heart">🔥</div>
+                    <div class="celeb-heart">💯</div>
+                    <div class="celeb-heart">🎊</div>
+                    <div class="celeb-heart">⚡</div>
+                    <div class="celeb-heart">🌟</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- More Apology Message (Hidden initially) -->
+        <div class="more-apology" id="moreApology">
+            <div class="more-apology-content">
+                <h3>Oh come on! 😏</h3>
+                <p>You know you're awesome! Stop being modest! Even on your "humble days" you're still the coolest person I know!</p>
+                <div class="patience-message">
+                    <i class="fas fa-smile-wink"></i>
+                    <span>I'll keep reminding you until you believe it!</span>
+                </div>
+                <button class="close-btn" onclick="closeMoreApology()">Fine, I'm awesome! 😄</button>
+            </div>
+        </div>
+
+        <!-- EPIC FEATURE MODALS -->
+        
+        <!-- Voice Challenge Modal -->
+        <div class="epic-modal" id="voiceModal">
+            <div class="modal-content">
+                <h3>🎤 Voice Challenge!</h3>
+                <p>Say something funny and watch the magic happen!</p>
+                <div class="voice-status" id="voiceStatus">Click to start listening...</div>
+                <div class="voice-result" id="voiceResult"></div>
+                <button class="voice-btn" onclick="toggleVoiceRecognition()">🎤 Start Listening</button>
+                <button class="close-btn" onclick="closeModal('voiceModal')">Close</button>
+            </div>
+        </div>
+
+        <!-- Drawing Game Modal -->
+        <div class="epic-modal" id="drawingModal">
+            <div class="modal-content">
+                <h3>🎨 Draw Together!</h3>
+                <p>Draw something awesome! Your bestie will see it!</p>
+                <canvas id="drawingCanvas" width="400" height="300"></canvas>
+                <div class="drawing-controls">
+                    <input type="color" id="colorPicker" value="#ff6b6b">
+                    <input type="range" id="brushSize" min="1" max="20" value="5">
+                    <button onclick="clearCanvas()">Clear</button>
+                    <button onclick="saveDrawing()">Save Art! 🎨</button>
+                </div>
+                <button class="close-btn" onclick="closeModal('drawingModal')">Close</button>
+            </div>
+        </div>
+
+        <!-- Meme Generator Modal -->
+        <div class="epic-modal" id="memeModal">
+            <div class="modal-content">
+                <h3>😂 Meme Generator!</h3>
+                <p>Create the most epic meme ever!</p>
+                <div class="meme-templates">
+                    <div class="meme-template" onclick="selectMemeTemplate('drake')">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzMzMzMzMyIvPjx0ZXh0IHg9IjUwIiB5PSI1MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE0IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RHJha2UgTWVtZTwvdGV4dD48L3N2Zz4=" alt="Drake Template">
+                        <span>Drake Pointing</span>
+                    </div>
+                    <div class="meme-template" onclick="selectMemeTemplate('distracted')">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzMzMzMzMyIvPjx0ZXh0IHg9IjUwIiB5PSI1MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE0IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RGlzdHJhY3RlZDwvdGV4dD48L3N2Zz4=" alt="Distracted Template">
+                        <span>Distracted Boyfriend</span>
+                    </div>
+                </div>
+                <div class="meme-editor" id="memeEditor" style="display: none;">
+                    <input type="text" id="topText" placeholder="Top text..." maxlength="50">
+                    <input type="text" id="bottomText" placeholder="Bottom text..." maxlength="50">
+                    <button onclick="generateMeme()">Generate Meme! 🎭</button>
+                </div>
+                <div class="meme-result" id="memeResult"></div>
+                <button class="close-btn" onclick="closeModal('memeModal')">Close</button>
+            </div>
+        </div>
+
+        <!-- Dance Party Modal -->
+        <div class="epic-modal" id="danceModal">
+            <div class="modal-content">
+                <h3>💃 Dance Party!</h3>
+                <p>Let's dance! Click the buttons to make me dance!</p>
+                <div class="dance-area">
+                    <div class="dancer" id="dancer">💃</div>
+                </div>
+                <div class="dance-controls">
+                    <button onclick="danceMove('spin')">🔄 Spin!</button>
+                    <button onclick="danceMove('jump')">⬆️ Jump!</button>
+                    <button onclick="danceMove('shake')">🕺 Shake!</button>
+                    <button onclick="danceMove('wave')">👋 Wave!</button>
+                    <button onclick="danceMove('random')">🎲 Random!</button>
+                </div>
+                <div class="dance-score">Dance Score: <span id="danceScore">0</span></div>
+                <button class="close-btn" onclick="closeModal('danceModal')">Close</button>
+            </div>
+        </div>
+
+        <!-- Secret Easter Egg Modal -->
+        <div class="epic-modal" id="secretModal">
+            <div class="modal-content">
+                <h3>🔐 Secret Code Challenge!</h3>
+                <p>Find the secret code to unlock the hidden message!</p>
+                <div class="code-hints">
+                    <p>Hint 1: It's related to our friendship</p>
+                    <p>Hint 2: It's 3 words</p>
+                    <p>Hint 3: Think about what makes us awesome</p>
+                </div>
+                <input type="text" id="secretCode" placeholder="Enter secret code..." onkeypress="checkSecretCode(event)">
+                <div class="secret-result" id="secretResult"></div>
+                <button class="close-btn" onclick="closeModal('secretModal')">Close</button>
+            </div>
+        </div>
+
+        <!-- Webcam Fun Modal -->
+        <div class="epic-modal" id="webcamModal">
+            <div class="modal-content">
+                <h3>📸 Webcam Fun!</h3>
+                <p>Let's add some funny filters to your face!</p>
+                <div class="webcam-container">
+                    <video id="webcamVideo" autoplay muted></video>
+                    <canvas id="webcamCanvas"></canvas>
+                </div>
+                <div class="filter-controls">
+                    <button onclick="applyFilter('rainbow')">🌈 Rainbow</button>
+                    <button onclick="applyFilter('bigeyes')">👀 Big Eyes</button>
+                    <button onclick="applyFilter('mustache')">👨 Mustache</button>
+                    <button onclick="applyFilter('hat')">🎩 Hat</button>
+                    <button onclick="takePhoto()">📸 Take Photo!</button>
+                </div>
+                <button class="close-btn" onclick="closeModal('webcamModal')">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
